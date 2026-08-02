@@ -138,7 +138,7 @@ abhängig von 3	závislý na něčem
 bedingt durch 4	podmíněn něčím
 betraut mit 3	pověřený něčím
 sich bewusst 2 sein	být si vědom něčeho
-müde von 3 sein, 2 müde sein	unavený něčím, mít něčeho dost
+müde von 3 sein, 2 müde sein	být unavený něčím, mít něčeho dost
 reich an 3	bohatý na něco
 schuld an 3	vinen něčím
 sich 2 sicher sein	být si něčím jist
@@ -260,7 +260,7 @@ angewiesen auf 4	odkázaný na někoho/něco
 behilflich bei 3	nápomocný při něčem
 beliebt bei 3	oblíbený u někoho
 bezeichnend für 4	příznačný pro něco
-böse auf 4, böse mit 3	naštvaný na někoho
+böse auf 4, böse mit 3, wütend auf 4	naštvaný na někoho
 charakteristisch für 4	charakteristický pro něco
 eifersüchtig auf 4	žárlivý na někoho
 einverstanden mit 3	srozuměn s něčím
@@ -272,7 +272,7 @@ erfahren in 3	zkušený v něčem
 erstaunt über 4	udivený něčím
 freundlich zu 3	přátelský k někomu
 geeignet für 4, geeignet zu 3	vhodný pro něco, k něčemu
-gespannt auf 4	zvědavý na něco, napjatě očekávající
+gespannt auf 4, neugierig auf 4	zvědavý na něco, napjatě očekávající
 gleichgültig gegenüber 3	lhostejný vůči něčemu
 glücklich über 4	šťastný z něčeho
 höflich zu 3	zdvořilý k někomu
@@ -294,7 +294,7 @@ wütend auf 4	rozzuřený na někoho
 wütend über 4	rozzuřený kvůli něčemu
 zurückhaltend mit 3	zdrženlivý s něčím
 die Abhängigkeit von 3	závislost na něčem
-der Anlass zu 3	podnět k něčemu
+der Anlass zu 3	podnět k něčemu, pohnutka k něčemu
 der Anteil an 3	podíl na něčem
 die Ausnahme von 3	výjimka z něčeho
 das Bedürfnis nach 3	potřeba něčeho
@@ -309,7 +309,7 @@ der Grund für 4	důvod pro něco
 der Hinweis auf 4	upozornění na něco, poukaz na
 die Klage über 4	stížnost na něco
 die Klage gegen 4	žaloba na někoho
-die Meinung über 4, die Meinung zu 3	názor na něco
+die Meinung über 4, die Meinung zu 3, der Ansicht über 4	názor na něco
 die Reaktion auf 4	reakce na něco
 der Respekt vor 3	respekt k někomu, úcta k
 die Schuld an 3	vina za něco
